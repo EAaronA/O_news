@@ -1,0 +1,62 @@
+Blog "O-News" 
+
+Definición de los proyectos y sus necesidades:
+ Especificaciones Técnicas
+  Desarrolladores de Front-end
+  HTML
+  SASS
+  JavaScript
+ Desarrolladores de Back-end
+ MySQL
+
+Costo
+ Activos Gratis
+  https://www.olympics.com 
+  https://www.espn.com.mx › olímpicos
+
+Fecha Límite
+    Finalización de las olimpiadas
+
+A. Metas y Objetivos del Proyecto
+ Meta
+ Mantener al día sobre las novedades de los deportes en las olimpiadas a todo tipo de fanáticos
+ Objetivos
+  crear un Blog
+  Tiene 3 o más páginas
+  Tema deportes
+  Tiene imágenes
+  Tiene texto relacionado con un tema
+
+Ciclo de Vida del Desarrollo de PEMS
+ Planificación
+  Utiliza visual studio code, ya que es gratis y  cuenta con varias extensiones que ayudan al desarrollo
+  Tener tres páginas en el sitio web
+  Conecte visual studio code a GitHub Repositorio relacionados al tema
+  Necesitamos usar HTML, SASS y JavaScript
+  
+ Análisis
+Investigación sobre cómo usar LAS DIFERENTES TECNOLOGIAS PARA EL DESARROLLO (HTML, SASS y JavaScript)
+Aprender mediante bootcamp y videos de youtube
+
+¿Cuántos recursos necesitamos para ejecutar nuestro sitio web?
+No muchos, siempre y cuando puedan ser alojados y vistos por nuestro propietario del producto.
+
+Diseño
+Se han documentado todos los requisitos del sistema.
+Las características del sitio web deben tener noticias relevantes y de tendencia sobre las olimpiadas.
+
+Implementación
+Escribe el código en visual studio code
+Hospeda el sitio web en un repositorio para que todos los integrantes del equipo puedan participar
+
+Pruebas e Integración
+Ejecutar el sitio web en busca de errores
+
+Mantenimiento
+Checar el sitio web de vez en cuando
+
+
+
+
+
+
